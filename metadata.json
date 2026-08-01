@@ -1,0 +1,6 @@
+{
+  "name": "Update Indicator",
+  "description": "Show package updates in your task bar",
+  "uuid": "update-indicator@luizvilasboas.codeberg.org",
+  "shell-version": ["48"]
+}
